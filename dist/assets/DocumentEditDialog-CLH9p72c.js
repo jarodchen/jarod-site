@@ -1,0 +1,1 @@
+import{t}from"./DocumentEditDialog-BXbrTMN3.js";export{t as default};

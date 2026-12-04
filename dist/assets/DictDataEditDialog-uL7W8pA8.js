@@ -1,0 +1,1 @@
+import{t}from"./DictDataEditDialog-DOzn8diy.js";export{t as default};
