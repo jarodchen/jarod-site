@@ -1,0 +1,1 @@
+import{t}from"./MenuEditDialog-5dvTiDe1.js";export{t as default};
