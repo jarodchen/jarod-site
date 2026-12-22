@@ -1,0 +1,1 @@
+import{t}from"./TenantEditDialog-CuT-8OKR.js";export{t as default};

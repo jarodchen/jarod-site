@@ -1,0 +1,1 @@
+import{t}from"./RegisterDialog-DfRg4lUg.js";export{t as default};

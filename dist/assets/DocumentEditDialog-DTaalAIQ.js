@@ -1,0 +1,1 @@
+import{t}from"./DocumentEditDialog-Dk9HDu2L.js";export{t as default};

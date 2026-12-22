@@ -1,0 +1,1 @@
+import{t}from"./DictTypeEditDialog-DZE0f-fR.js";export{t as default};
