@@ -1,1 +1,0 @@
-import{a as t,o as i,r as a,t as s}from"./request-BUOcH09W.js";var e={getBlacklist:t=>a("/security/blacklist",t),getRateLimit:()=>a("/security/ratelimit"),updateRateLimit:t=>i("/security/ratelimit",t),addBlacklist:i=>t("/security/blacklist",i),removeBlacklist:t=>s(`/security/blacklist/${t}`)};export{e as t};

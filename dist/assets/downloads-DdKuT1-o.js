@@ -1,0 +1,1 @@
+import{r as o}from"./request-B1cU_3LB.js";var s={getDownloads:()=>o("/downloads",{},{showLoading:!1})};export{s as t};

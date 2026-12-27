@@ -1,1 +1,0 @@
-import{r as o}from"./request-BUOcH09W.js";var s={getDownloads:()=>o("/downloads",{},{showLoading:!1})};export{s as t};

@@ -1,0 +1,1 @@
+import{t}from"./I18nEditDialog-CURdfNlz.js";export{t as default};

@@ -1,0 +1,1 @@
+import{t}from"./RegisterDialog-bNNGyu06.js";export{t as default};

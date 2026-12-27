@@ -1,0 +1,1 @@
+import{a as e,o as s,r as t,t as m}from"./request-B1cU_3LB.js";var n={getTree:()=>t("/system/menu/tree"),getList:e=>t("/system/menu/list",e),create:s=>e("/system/menu",s),update:(e,t)=>s(`/system/menu/${e}`,t),delete:e=>m(`/system/menu/${e}`),getMenuOptions:()=>t("/system/menu/options"),getPermsOptions:()=>t("/system/menu/perms-options")};export{n as t};

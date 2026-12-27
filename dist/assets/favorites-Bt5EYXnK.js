@@ -1,1 +1,0 @@
-import{t as o}from"./favorites-Dt4PmCpt.js";export{o as useFavoritesStore};

@@ -1,0 +1,1 @@
+import{t}from"./TenantEditDialog-CQ2cp_DZ.js";export{t as default};

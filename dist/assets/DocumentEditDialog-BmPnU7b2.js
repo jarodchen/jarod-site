@@ -1,1 +1,0 @@
-import{t}from"./DocumentEditDialog-BYP1hPx0.js";export{t as default};

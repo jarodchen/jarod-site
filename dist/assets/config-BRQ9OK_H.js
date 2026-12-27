@@ -1,0 +1,1 @@
+import{a as s,o as t,r as e,t as a}from"./request-B1cU_3LB.js";var o={getList:s=>e("/system/config/list",s),changeStatus:(s,e)=>t(`/system/config/${s}/status`,{status:e}),delete:s=>a(`/system/config/${s}`),update:(s,e)=>t(`/system/config/${s}`,e),create:t=>s("/system/config",t)};export{o as t};

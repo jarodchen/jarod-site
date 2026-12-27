@@ -1,1 +1,0 @@
-import{a,r as o,t as s}from"./request-BUOcH09W.js";var r={getList:()=>o("/favorites",{},{showLoading:!1}),add:o=>a("/favorites",o,{showLoading:!1}),remove:a=>s(`/favorites/${a}`,{},{showLoading:!1})};export{r as t};

@@ -1,0 +1,1 @@
+import{r}from"./request-B1cU_3LB.js";var o={getReport:o=>r("/workbench/report",o,{showLoading:!1})};export{o as t};

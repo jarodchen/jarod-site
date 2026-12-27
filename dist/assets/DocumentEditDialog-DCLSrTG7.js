@@ -1,0 +1,1 @@
+import{t}from"./DocumentEditDialog-DBexQkM6.js";export{t as default};
