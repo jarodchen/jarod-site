@@ -1,0 +1,1 @@
+import{t}from"./Textpad-DKVM7HmW.js";export{t as default};

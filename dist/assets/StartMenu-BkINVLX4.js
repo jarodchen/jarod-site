@@ -1,0 +1,1 @@
+import{t}from"./StartMenu-CNe7PtlI.js";export{t as default};

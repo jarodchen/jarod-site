@@ -1,0 +1,1 @@
+import{t as a}from"./Game2048-B3ddy37a.js";export{a as default};

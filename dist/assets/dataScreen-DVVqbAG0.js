@@ -1,0 +1,1 @@
+import{t as a}from"./dataScreen-BGfWjtTY.js";export{a as default};

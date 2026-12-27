@@ -1,0 +1,1 @@
+import{t}from"./SectionCard-DSie6zzX.js";export{t as default};

@@ -1,0 +1,1 @@
+import{Cr as r,Yn as e,sr as s}from"./element-icons-DWiQ3FF2.js";import{t as a}from"./_plugin-vue_export-helper-DgLP3hnZ.js";s();var o={class:""};var t=a({},[["render",function(s,a){return r(),e("div",o,"demo2-sub1")}]]);export{t as default};

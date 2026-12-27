@@ -1,0 +1,1 @@
+import{t as a}from"./I18nDetailDialog-UDI5SCOQ.js";export{a as default};

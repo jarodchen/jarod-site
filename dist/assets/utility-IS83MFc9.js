@@ -1,0 +1,1 @@
+import{a as t,o as e,r as o,t as i}from"./request-BUOcH09W.js";var s={getNoteCategories:()=>o("/utility/note-categories"),getNotes:t=>o("/utility/notes",t),getNote:t=>o(`/utility/notes/${t}`),createNote:e=>t("/utility/notes",e),updateNote:(t,o)=>e(`/utility/notes/${t}`,o),deleteNote:t=>i(`/utility/notes/${t}`)};export{s as t};

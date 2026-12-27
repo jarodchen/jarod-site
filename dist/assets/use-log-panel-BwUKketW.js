@@ -1,0 +1,1 @@
+import{Ur as e,Xr as a}from"./element-icons-DWiQ3FF2.js";e();var l=a(!1);function o(){return{visible:l,open:()=>{l.value=!0},close:()=>{l.value=!1},toggle:()=>{l.value=!l.value}}}export{o as t};

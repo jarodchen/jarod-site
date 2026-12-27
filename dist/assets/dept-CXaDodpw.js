@@ -1,0 +1,1 @@
+import{a as t,o as e,r as s,t as a}from"./request-BUOcH09W.js";var d={getTree:()=>s("/system/dept/tree"),getList:t=>s("/system/dept/list",t),delete:t=>a(`/system/dept/${t}`),update:(t,s)=>e(`/system/dept/${t}`,s),changeStatus:(t,s)=>e(`/system/dept/${t}/status`,{status:s}),create:e=>t("/system/dept",e)};export{d as t};

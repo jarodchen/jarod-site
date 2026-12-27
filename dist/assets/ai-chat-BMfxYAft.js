@@ -1,0 +1,1 @@
+import{Cr as s,qn as a,sr as e}from"./element-icons-DWiQ3FF2.js";import{t as r}from"./AiChatEmbed-Ck0SytTN.js";e();var t={__name:"index",setup:e=>(e,t)=>(s(),a(r))};export{t as default};
