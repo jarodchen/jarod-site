@@ -1,0 +1,1 @@
+import{a,r as o,t as s}from"./request-DMypYs5a.js";var r={getList:()=>o("/favorites",{},{showLoading:!1}),add:o=>a("/favorites",o,{showLoading:!1}),remove:a=>s(`/favorites/${a}`,{},{showLoading:!1})};export{r as t};

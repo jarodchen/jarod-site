@@ -1,0 +1,1 @@
+import{t}from"./EditDialog-DKOIVpeZ.js";export{t as default};

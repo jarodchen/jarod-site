@@ -1,0 +1,1 @@
+import{t as a}from"./EmbedIframe-DkXqsGoX.js";export{a as default};

@@ -1,0 +1,1 @@
+import{a as s,o as t,r as e,t as a}from"./request-DMypYs5a.js";var o={getList:s=>e("/system/post/list",s),changeStatus:(s,e)=>t(`/system/post/${s}/status`,{status:e}),delete:s=>a(`/system/post/${s}`),update:(s,e)=>t(`/system/post/${s}`,e),create:t=>s("/system/post",t)};export{o as t};

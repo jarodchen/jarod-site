@@ -1,0 +1,1 @@
+import{a as e,o as t,r as a,t as s}from"./request-DMypYs5a.js";var f={getAll:()=>a("/system/feature-flag/all"),getList:e=>a("/system/feature-flag/list",e),create:t=>e("/system/feature-flag",t),update:(e,a)=>t(`/system/feature-flag/${e}`,a),changeStatus:(e,a)=>t(`/system/feature-flag/${e}/status`,{isEnabled:a}),delete:e=>s(`/system/feature-flag/${e}`)};export{f as t};

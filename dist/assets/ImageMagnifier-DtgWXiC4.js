@@ -1,0 +1,1 @@
+import{t as a}from"./ImageMagnifier-UrNLNHfb.js";export{a as default};

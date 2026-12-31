@@ -1,0 +1,1 @@
+import{t}from"./DocumentEditDialog-D3gr_cr-.js";export{t as default};

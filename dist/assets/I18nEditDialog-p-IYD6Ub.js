@@ -1,0 +1,1 @@
+import{t}from"./I18nEditDialog-BQxGVfgP.js";export{t as default};

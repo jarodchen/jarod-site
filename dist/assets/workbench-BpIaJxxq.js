@@ -1,0 +1,1 @@
+import{r}from"./request-DMypYs5a.js";var o={getReport:o=>r("/workbench/report",o,{showLoading:!1})};export{o as t};

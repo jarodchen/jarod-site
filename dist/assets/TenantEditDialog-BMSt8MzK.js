@@ -1,0 +1,1 @@
+import{t}from"./TenantEditDialog-Du3gK0pj.js";export{t as default};

@@ -1,0 +1,1 @@
+import{t}from"./MenuEditDialog-CrUM2eJ6.js";export{t as default};

@@ -1,1 +1,0 @@
-import{t as o}from"./favorites-Bo0xzgNx.js";export{o as useFavoritesStore};
